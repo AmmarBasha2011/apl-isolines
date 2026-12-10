@@ -3,7 +3,7 @@
  "package": "isolines",
  "version": "1.0.0",
  "title": "مكتبة isolines للغة APL",
- "description": "مكتبة isolines للغة APL. كلمات عربية للغة APL تلف حزمة isolines.",
+ "description": "استخراج خطوط الكنتور والنطاقات الملوّنة بأسماء عربية: التحويلات الجغرافية وGDAL.",
  "entry": "isolines_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
